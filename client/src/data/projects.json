@@ -1,0 +1,24 @@
+
+[
+  {
+    "title": "Glow Cosmetics",
+    "image": "https://source.unsplash.com/featured/?cosmetics,website",
+    "description": "An e-commerce website for a beauty brand with custom checkout and product filtering.",
+    "tech": ["React", "Tailwind", "Stripe"],
+    "link": "https://glow-cosmetics.example.com"
+  },
+  {
+    "title": "Jaachi's Blog Platform",
+    "image": "https://source.unsplash.com/featured/?blog,tech",
+    "description": "A modern blog platform with content management and dark mode.",
+    "tech": ["React", "Node.js", "MongoDB"],
+    "link": "https://jaachiblog.example.com"
+  },
+  {
+    "title": "Real Estate Dashboard",
+    "image": "https://source.unsplash.com/featured/?real-estate,dashboard",
+    "description": "Admin dashboard for property listings, analytics, and user management.",
+    "tech": ["React", "Express", "Chart.js"],
+    "link": "https://dashboard.example.com"
+  }
+]
